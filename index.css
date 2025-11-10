@@ -1,0 +1,162 @@
+  * { 
+    box-sizing: border-box; 
+    margin:0; padding:0; 
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #a8e5f5b3;
+    color: #172b4d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {display: flex;
+    padding: 16px 24px;
+    background: #0000000f;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);   
+  }
+  header h1 {
+    font-size: 20px;  
+  } 
+ 
+  .add-job-btn {
+    float: right;
+    background: #0079bf;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    margin-left: 1000px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+    }
+  .add-job-btn:hover {
+    background: #026aa7;
+    }
+
+  main {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    overflow-x: auto;
+    flex: 1;
+  }
+
+  .column {
+    background: #00000018;
+    border-radius: 8px;
+    min-width: 260px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .column h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #172b4d;
+  }
+
+  .add-form {
+    background: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+  .add-form input, .add-form select {
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    }
+
+  .form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    }
+
+  .save-btn, .cancel-btn {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    }
+
+  .save-btn {
+    background: #5aac44;
+    color: white;
+    }
+
+  .cancel-btn {
+    background: #eb5a46;
+    color: white;
+    }
+  .save-btn:hover { 
+    background: #519839; 
+    }
+  .cancel-btn:hover { 
+    background: #cf513d; 
+    }
+
+
+  .card {
+    background: #ebecf0;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: grab;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #6b778c;
+  }
+
+  .card .status {
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .add-card {
+    margin-top: auto;
+    padding: 8px;
+    background: #5aac44;
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .add-card:hover { 
+    background: #519839; 
+  }
+
+  /* Scrollbar for horizontal columns */
+  main::-webkit-scrollbar { 
+    height: 8px; 
+  }
+  main::-webkit-scrollbar-thumb { 
+    background: rgba(0,0,0,0.15); 
+    border-radius: 4px; 
+  }
+
+  @media (max-width: 600px) {
+    main { 
+      flex-direction: column; 
+      overflow-x: hidden; 
+    }
+  }
